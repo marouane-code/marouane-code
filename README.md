@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080808,55:260707,100:9B111E&text=MAROUANE%20SAISSI&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20%7C%20AI%20%26%20DATA%20%7C%20CYBERSECURITY&descAlignY=62&descSize=13" width="100%" alt="Marouane Saissi — dark red developer banner" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Marouane Saissi — dark red developer banner" />
 
 <a href="https://github.com/marouane-code">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E85D65&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student;AI+%26+Data+Enthusiast;Full-Stack+Developer;Building+ideas+into+useful+software" alt="Animated developer introduction" />
