@@ -1,42 +1,36 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1120,55:172554,100:38BDF8&text=MAROUANE&fontColor=F8FAFC&fontSize=52&fontAlignY=38&desc=Software%20Developer%20%7C%20Building%20Ideas%20Into%20Reality&descAlignY=60&descSize=15" width="100%" alt="Marouane profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050505,45:260707,100:8B0000&text=MAROUANE&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=THE%20ULTIMATE%20DEVELOPER%20%E2%80%A2%20SOFTWARE%20ENGINEERING&descAlignY=62&descSize=14" width="100%" alt="Black and red Shadow-inspired profile banner" />
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Software+Development+Student;Full-Stack+Web+Developer;Exploring+Artificial+Intelligence;Always+Learning.+Always+Building." alt="Typing introduction" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2800&pause=850&color=FF3434&center=true&vCenter=true&width=720&lines=SOFTWARE+DEVELOPER;FULL-STACK+WEB+BUILDER;AI+%26+CYBERSECURITY+ENTHUSIAST;CHAOS+CONTROL%3A+IDEAS+INTO+REALITY" alt="Animated developer tagline" />
 
 <p>
-<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/GitHub-marouane--code-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/marouane-code?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-172554?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Projects" /></a>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-8B0000?style=for-the-badge&labelColor=050505" alt="Status online" />
+<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/GITHUB-MAROUANE--CODE-111111?style=for-the-badge&logo=github&logoColor=FF3434" alt="GitHub profile" /></a>
+<a href="https://github.com/marouane-code?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-ACCESS-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
 </p>
+<sub>「 I am the ultimate life form. 」 — Shadow-inspired edition</sub>
 </div>
 
 ---
 
-## `$ whoami`
+## ▸ 01 / IDENTITY
 
-Hey! I'm **Marouane**, a software development student and developer from Morocco.
+Hey, I'm **Marouane**, a software development student and developer from Morocco.
 
-- 🎓 Studying software engineering (4IIR).
+- 🎓 Software engineering student — 4IIR.
 - 💻 Building web applications and practical software solutions.
 - 🤖 Interested in artificial intelligence, cybersecurity and emerging technologies.
-- 🤝 Vice-president of **AI Nexus Rabat**, collaborating around technology and innovation.
-- 🌱 Always learning, experimenting and improving.
+- ⚡ Vice-president of **AI Nexus Rabat**.
+- 🔴 Driven by curiosity, precision and the next challenge.
 
-## `$ tech-stack`
+## ▸ 02 / ARSENAL
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,php,js,html,css&theme=dark" />
-<source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,php,js,html,css&theme=light" />
-<img src="https://skillicons.dev/icons?i=python,java,php,js,html,css&theme=dark" alt="Languages" />
-</picture>
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,php,js,html,css,django,react,laravel,tailwind,mysql,git,github,docker,vite&theme=dark" alt="Languages, frameworks and tools" />
+</p>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=django,react,laravel,tailwind,mysql,git,github,docker,vite&theme=dark" />
-<source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=django,react,laravel,tailwind,mysql,git,github,docker,vite&theme=light" />
-<img src="https://skillicons.dev/icons?i=django,react,laravel,tailwind,mysql,git,github,docker,vite&theme=dark" alt="Frameworks and tools" />
-</picture>
-
-## `$ featured-projects`
+## ▸ 03 / SELECTED MISSIONS
 
 <table>
 <tr>
@@ -45,18 +39,18 @@ Hey! I'm **Marouane**, a software development student and developer from Morocco
 ### 🍽️ MangerManger
 Restaurant ERP for orders, reservations, inventory, staff workflows and analytics, including AI-powered review sentiment analysis.
 
-**Stack:** Django · React · MySQL
+**STACK** · Django / React / MySQL
 
-<a href="https://github.com/marouane-code/PFA">Explore repository →</a>
+<a href="https://github.com/marouane-code/PFA">↗ ACCESS REPOSITORY</a>
 </td>
 <td width="50%" valign="top">
 
 ### 🛍️ Mario Clothes
-Django fashion e-commerce and stock-management platform with product browsing, cart, checkout and POS workflow.
+Fashion e-commerce and stock-management platform with product browsing, cart, checkout and POS workflow.
 
-**Stack:** Python · Django · MySQL
+**STACK** · Python / Django / MySQL
 
-<a href="https://github.com/marouane-code/Oshop">Explore repository →</a>
+<a href="https://github.com/marouane-code/Oshop">↗ ACCESS REPOSITORY</a>
 </td>
 </tr>
 <tr>
@@ -65,60 +59,31 @@ Django fashion e-commerce and stock-management platform with product browsing, c
 ### ⚙️ LaravelProject
 Laravel application repository — project details will be expanded as its documentation develops.
 
-**Stack:** PHP · Laravel
+**STACK** · PHP / Laravel
 
-<a href="https://github.com/marouane-code/LaravelProject">Explore repository →</a>
+<a href="https://github.com/marouane-code/LaravelProject">↗ ACCESS REPOSITORY</a>
 </td>
 </tr>
 </table>
 
-## `$ github-activity`
+## ▸ 04 / SYSTEM PERFORMANCE
 
 <div align="center">
-<a href="https://github.com/marouane-code">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA&rank_icon=github" />
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0369A1&text_color=334155&icon_color=7C3AED&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&icon_color=A78BFA&rank_icon=github" alt="GitHub statistics" />
-</picture>
-</a>
-<a href="https://github.com/marouane-code">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" />
-<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0369A1&text_color=334155" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1" alt="Top languages" />
-</picture>
-</a>
+<a href="https://github.com/marouane-code"><img height="165" src="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=090909&title_color=FF3434&text_color=E5E5E5&icon_color=CC0000&rank_icon=github" alt="GitHub statistics" /></a>
+<a href="https://github.com/marouane-code"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=090909&title_color=FF3434&text_color=E5E5E5" alt="Top languages" /></a>
 <br/>
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=marouane-code&theme=dark&hide_border=true&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" />
-<source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=marouane-code&theme=default&hide_border=true&ring=0369A1&fire=7C3AED&currStreakLabel=0369A1" />
-<img src="https://streak-stats.demolab.com?user=marouane-code&theme=dark&hide_border=true&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" alt="Contribution streak" />
-</picture>
+<img src="https://streak-stats.demolab.com?user=marouane-code&theme=dark&hide_border=true&background=090909&ring=FF3434&fire=CC0000&currStreakLabel=FF3434" alt="Contribution streak" />
 </div>
 
-## `$ contribution-graph`
+## ▸ 05 / CHAOS ENERGY
 
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marouane-code/marouane-code/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marouane-code/marouane-code/output/github-contribution-grid-snake.svg" />
-<img alt="Animated contribution snake" src="https://raw.githubusercontent.com/marouane-code/marouane-code/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-</div>
-
-## `$ connect`
-
-<div align="center">
-<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/GitHub-Follow-0B1120?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<!-- Add your LinkedIn and professional email links here when ready. -->
-</div>
-
-<div align="center">
-
-### `while (curious) { keepBuilding(); }`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,55:172554,100:0B1120&height=110&section=footer" width="100%" alt="Footer wave" />
-
-<sub>Designed with curiosity and a lot of ☕ by Marouane.</sub>
+<img src="https://raw.githubusercontent.com/marouane-code/marouane-code/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
+<br/><br/>
+<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/ FOLLOW ON GITHUB -050505?style=for-the-badge&logo=github&logoColor=FF3434" alt="Follow on GitHub" /></a>
+<br/><br/>
+<sub>「 Where there's light, there's shadow. 」</sub>
+<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,55:260707,100:050505&height=120&section=footer" width="100%" alt="Red and black footer" />
+<sub>BUILT WITH FOCUS. POWERED BY CURIOSITY. — MAROUANE</sub>
 </div>
