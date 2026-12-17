@@ -1,105 +1,125 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:050505,45:260707,100:8B0000&text=MAROUANE%20SAISSI&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20%7C%20AI%20%26%20DATA%20%7C%20CYBERSECURITY&descAlignY=62&descSize=13" width="100%" alt="Black and red Shadow-inspired profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080808,55:260707,100:9B111E&text=MAROUANE%20SAISSI&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=COMPUTER%20ENGINEERING%20%7C%20AI%20%26%20DATA%20%7C%20CYBERSECURITY&descAlignY=62&descSize=13" width="100%" alt="Marouane Saissi — dark red developer banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2800&pause=850&color=FF3434&center=true&vCenter=true&width=720&lines=COMPUTER+ENGINEERING+STUDENT;AI+%26+DATA+ENTHUSIAST;FULL-STACK+DEVELOPER;CHAOS+CONTROL%3A+IDEAS+INTO+REALITY" alt="Animated developer tagline" />
+<a href="https://github.com/marouane-code">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E85D65&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student;AI+%26+Data+Enthusiast;Full-Stack+Developer;Building+ideas+into+useful+software" alt="Animated developer introduction" />
+</a>
 
 <p>
-<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-8B0000?style=for-the-badge&labelColor=050505" alt="Open to opportunities" />
-<a href="mailto:saissimarouane4@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&logo=gmail&logoColor=FF3434" alt="Email" /></a>
-<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/GITHUB-MAROUANE--CODE-111111?style=for-the-badge&logo=github&logoColor=FF3434" alt="GitHub profile" /></a>
+  <img src="https://img.shields.io/badge/BASED_IN-RABAT%2C_MOROCCO-171717?style=flat-square&labelColor=8B1E2D" alt="Based in Rabat Morocco" />
+  <img src="https://img.shields.io/badge/FOCUS-AI_%26_DATA-171717?style=flat-square&labelColor=8B1E2D" alt="Focus AI and Data" />
+  <img src="https://img.shields.io/badge/ROLE-AI_NEXUS_VICE--PRESIDENT-171717?style=flat-square&labelColor=8B1E2D" alt="AI Nexus Vice-President" />
 </p>
-<sub>「 Where there's light, there's shadow. 」 — Shadow-inspired edition</sub>
+
+<a href="mailto:saissimarouane4@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-242424?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Marouane" /></a>
+<a href="https://github.com/marouane-code"><img src="https://img.shields.io/badge/GitHub-Follow-242424?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+
 </div>
 
 ---
 
-## ▸ 01 / PROFILE
+## About
 
-**Marouane Saissi** — Computer Engineering and Networks student at **EMSI Rabat**, focused on **Artificial Intelligence and Data**.
+I'm **Marouane Saissi**, a Computer Engineering and Networks student at **EMSI Rabat** (2023–2028), interested in building practical software and exploring the intersection of **Artificial Intelligence, Data, and Cybersecurity**.
 
-Comfortable with Python, SQL and application development, with a solid foundation in networking and cybersecurity. Interested in data analysis and AI applied to security. Autonomous, rigorous and analytical, with a strong sense of responsibility and teamwork.
+I enjoy turning ideas into useful applications, learning new technologies, and working with teams on real-world projects. I'm also the **Vice-President of AI Nexus Rabat**, where I help organize student activities around AI and technology.
 
+- **Currently learning:** AI, data engineering, and modern application development
+- **Interests:** Full-stack development · Data & AI · Cybersecurity
 - **Location:** Rabat, Morocco
-- **Email:** [saissimarouane4@gmail.com](mailto:saissimarouane4@gmail.com)
-- **Phone:** [+212 622 426 889](tel:+212622426889)
-- **Driving licence:** Category B
-- **Role:** Vice-President, EMSI AI Nexus Rabat
 
-## ▸ 02 / EDUCATION
+## Experience
 
-**Engineering in Computer Science and Networks**  
-École Marocaine des Sciences de l'Ingénieur (EMSI), Rabat  
-2023 – 2028
+<details open>
+<summary><strong>Software Developer Intern · HLQ Consulting</strong> — July–August 2026</summary>
 
-## ▸ 03 / EXPERIENCE
+- Developed a reservation-management REST API using Java and Spring Boot.
+- Integrated Google Apps Script and Google Sheets into the booking workflow.
+- Worked on concurrency handling to help prevent duplicate reservations.
+- Documented and tested API endpoints with Swagger/OpenAPI, Postman, and JUnit.
+</details>
 
-**Software Developer Intern — HLQ Consulting**  
-*8 July 2026 – 4 August 2026*
-- Developed a Java / Spring Boot REST API for reservation management, integrated with Google Apps Script and Google Sheets.
-- Managed concurrent booking requests using `ReentrantLock` and `ConcurrentHashMap` to prevent double reservations.
-- Documented endpoints with Swagger / OpenAPI and performed tests using Postman and JUnit.
+<details>
+<summary><strong>Assistant Engineer Intern · OCP Group, Safi</strong> — July–August 2025</summary>
 
-**Assistant Engineer — OCP Group, Safi**  
-*1 July 2025 – 1 August 2025*
-- Designed interfaces with input validation and server-side controls using SQL.
-- Applied secure development best practices.
+- Worked on interfaces with input validation and server-side controls.
+- Used SQL and applied secure-development practices.
+</details>
 
-**Vice-President — EMSI AI Nexus Rabat**
-- Co-lead the AI and Data club.
-- Help organize events and practical workshops for students.
+<details>
+<summary><strong>Vice-President · AI Nexus Rabat</strong></summary>
 
-## ▸ 04 / TECHNICAL ARSENAL
+- Help lead a student club focused on AI and emerging technologies.
+- Help coordinate events, workshops, and collaborative activities.
+</details>
 
-**Data & AI:** Python, SQL, MySQL, PL/SQL, Pandas, NumPy, Matplotlib, Scikit-learn, Jupyter  
-**Development:** C, C++, Java, JavaScript, PHP, Visual Basic, HTML/CSS, Django, Laravel, React, Node.js  
-**Networks & Security:** OSI and TCP/IP models, HTTP/HTTPS, DNS, DHCP, FTP, SSH, Wireshark, Nmap, Linux, IP configuration and subnetting  
-**Tools:** Git, GitHub, Postman, Swagger / OpenAPI
+## Tech Stack
 
-## ▸ 05 / SELECTED PROJECTS
+**Languages**
 
-| Project | Description | Technologies |
-|---|---|---|
-| **MangerManger** | Smart restaurant management platform with a deep-learning model for sentiment analysis. | Django, React, Deep Learning |
-| **EventPro** | Ticketing platform with real-time messaging. | React, Node.js |
-| **EduPlatform** | Account management and quizzes with integrated security. | PHP, Laravel, MySQL |
-| **Electfact** | Customer management and automated invoicing. | Visual Basic |
-| **RestoSys** | Restaurant management application. | Django, React |
-| **TechStore** | Store management application. | Django, React |
-| **ScooterSys** | Scooter management application. | C++, Java |
-| **DentalCare** | Dental practice management application. | Django, React |
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,php,html,css" alt="Programming languages" />
+</p>
 
-**Featured repositories:** [MangerManger](https://github.com/marouane-code/PFA) · [Mario Clothes](https://github.com/marouane-code/Oshop) · [LaravelProject](https://github.com/marouane-code/LaravelProject)
+**Frameworks & Data**
 
-## ▸ 06 / CERTIFICATIONS
+<p>
+<img src="https://skillicons.dev/icons?i=django,laravel,react,nodejs,mysql,postgres,mongodb" alt="Frameworks and databases" />
+</p>
 
-- **Introduction to Object-Oriented Programming in C++** — École Polytechnique Fédérale de Lausanne · December 2025
-- **JavaScript, jQuery, and JSON** — University of Michigan · December 2025
-- **Using Python to Access Web Data** — University of Michigan (Coursera) · May 2026
-- **Software Engineering: Software Design and Project Management** — The Hong Kong University of Science and Technology (Coursera) · May 2026
+**Tools & Platforms**
 
-## ▸ 07 / PROFESSIONAL SKILLS
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,docker,postman,vscode,idea" alt="Developer tools" />
+</p>
 
-**Soft skills:** Responsibility · Teamwork · Adaptability · Creativity · Problem-solving · Effective communication
+**Additional areas:** Pandas · NumPy · Matplotlib · Scikit-learn · PL/SQL · Wireshark · Nmap · TCP/IP · REST APIs
 
-**Languages:** French — Native · English — Advanced
+## Selected Projects
 
-## ▸ 08 / SYSTEM PERFORMANCE
+| Project | What it does | Technologies |
+|:--|:--|:--|
+| **MangerManger** | Restaurant management platform with sentiment analysis | Django, React, Deep Learning |
+| **EventPro** | Event ticketing platform with real-time messaging | React, Node.js |
+| **EduPlatform** | User management and quiz platform | Laravel, PHP, MySQL |
+| **Electfact** | Customer management and automated invoicing | Visual Basic |
+| **RepairShop Management** | Multi-shop repair tracking and commission management | Java, Swing, MySQL |
+
+**Explore my repositories:** [PFA](https://github.com/marouane-code/PFA) · [Oshop](https://github.com/marouane-code/Oshop) · [LaravelProject](https://github.com/marouane-code/LaravelProject)
+
+## GitHub Activity
 
 <div align="center">
-<a href="https://github.com/marouane-code"><img height="165" src="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=090909&title_color=FF3434&text_color=E5E5E5&icon_color=CC0000&rank_icon=github" alt="GitHub statistics" /></a>
-<a href="https://github.com/marouane-code"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=090909&title_color=FF3434&text_color=E5E5E5" alt="Top languages" /></a>
-<br/>
-<img src="https://streak-stats.demolab.com?user=marouane-code&theme=dark&hide_border=true&background=090909&ring=FF3434&fire=CC0000&currStreakLabel=FF3434" alt="Contribution streak" />
+  <a href="https://github.com/marouane-code">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=marouane-code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E85D65&text_color=E6EDF3&icon_color=E85D65&rank_icon=github" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/marouane-code">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marouane-code&layout=compact&hide_border=true&bg_color=0D1117&title_color=E85D65&text_color=E6EDF3" alt="Most used languages" />
+  </a>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=marouane-code&hide_border=true&background=0D1117&ring=E85D65&fire=E85D65&currStreakLabel=E85D65&sideLabels=E6EDF3&dates=8B949E" alt="GitHub contribution streak" />
 </div>
 
-## ▸ 09 / CHAOS ENERGY
+## Certifications
+
+- Introduction to Object-Oriented Programming in C++ — EPFL
+- JavaScript, jQuery, and JSON — University of Michigan
+- Using Python to Access Web Data — University of Michigan
+- Software Engineering: Software Design and Project Management — HKUST
+
+## Beyond Code
+
+**Strengths:** Teamwork · Problem-solving · Adaptability · Creativity · Communication
+
+**Languages:** French · English
+
+---
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/marouane-code/marouane-code/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake" />
-<br/><br/>
-<a href="mailto:saissimarouane4@gmail.com"><img src="https://img.shields.io/badge/CONTACT-MAROUANE-8B0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Marouane" /></a>
-<br/><br/>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,55:260707,100:050505&height=120&section=footer" width="100%" alt="Red and black footer" />
-<sub>BUILT WITH FOCUS. POWERED BY CURIOSITY. — MAROUANE SAISSI</sub>
+
+*Thanks for visiting — feel free to explore my work or get in touch.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:9B111E,55:260707,100:080808" width="100%" alt="Dark red footer" />
+
 </div>
